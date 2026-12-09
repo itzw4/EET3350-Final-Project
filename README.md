@@ -15,12 +15,13 @@ This is our final project for EET 3350 Embedded Systems at the University of Tol
 
 ## Progress Checklist
 - [x] Create GitHub repository
-- [ ] Confirm all team members have access
-- [ ] Complete project design
-- [ ] Write and test C code
-- [ ] Complete Wokwi simulation
-- [ ] Upload project documentation
-- [ ] Complete final testing
+- [x] Confirm all team members have access
+- [x] Complete project design
+- [x] Write and test C code
+- [x] Complete Wokwi simulation
+- [x] Upload project documentation
+- [x] Complete final testing
 
 ## Wokwi Simulation
 Project link: To be added
+https://wokwi.com/projects/482894770777160705
